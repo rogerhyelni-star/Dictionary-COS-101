@@ -67,7 +67,7 @@ Dictionary = {
     "king": "Tor"
 },
 
-igala_dictionary = {
+"igala": {
     "Good morning": "Olo-du-du",
     "Good afternoon": "Ọlọ'rọka",
     "Good evening": "Ọla'nẹ",
