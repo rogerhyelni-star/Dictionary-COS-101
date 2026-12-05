@@ -11,15 +11,7 @@ result = StringVar()
 result_label = Label(window, textvariable=result)
 result_label.pack()
 
-def search_word(word):
-    if word not in dictionary:
-        result.set("not in the dictionary")
-    else:
-        result.set(dictionary[word])
 
-
-button = Button(window, text="Translate", command=lambda: search_word(entry.get()))
-button.pack()
 Dictionary = {
  "bura": {
         "Enter": "Lekwa",
@@ -117,5 +109,23 @@ Dictionary = {
     "Tree": "Osisi",
     "Come": "Bịa",
     "Go": "Gaa"
-},
+ }
+}
+
+
+def search_word(word):
+    matches = []
+    for language, words in Dictionary.items():
+        for english, translated in words.items():
+            if english.lower() == word.lower():
+                matches.append(f"{language}: {translated}")
+
+    if matches:
+        result.set("\n".join(matches))
+    else:
+        result.set("not in the dictionary")
+
+button = Button(window, text="Translate", command=lambda: search_word(entry.get().strip()))
+button.pack()
 window.mainloop()
+
