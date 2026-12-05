@@ -110,6 +110,13 @@ Dictionary = {
     "Come": "Bịa",
     "Go": "Gaa"
  }
+
+
+
+
+
+
+ 
 }
 
 
