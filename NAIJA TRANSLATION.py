@@ -97,3 +97,4 @@ Dictionary = {
     "Five": "Ẹlu"
 }
 
+window.mainloop()
