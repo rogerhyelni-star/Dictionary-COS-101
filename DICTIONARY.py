@@ -1,12 +1,6 @@
 Dictionary = {
  "bura": {
-        "Lekwa": "enter",
-        "Mbiryà": "pinch",
-        "delemtà": "sell",
-        "Yari": "millet",
-        "Ptsà": "roast",
-        "Wùtà": "see",
-        "Wùlfù": "seed",
+      
         "Tsawa": "lock",
         "Mbersa": "believe",
         "Shara": "unroll",
@@ -19,7 +13,14 @@ Dictionary = {
         "Kumshi": "laugh",
         "Kwasuku": "market",
         "Dùwàri": "hide",
-        "Kuhyi": "king"
+        "Kuhyi": "king",
+        "Lekwa": "enter",
+        "Mbiryà": "pinch",
+        "delemtà": "sell",
+        "Yari": "millet",
+        "Ptsà": "roast",
+        "Wùtà": "see",
+        "Wùlfù": "seed",
     },
 
 "igala":{
