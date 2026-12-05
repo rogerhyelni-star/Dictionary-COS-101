@@ -95,6 +95,27 @@ Dictionary = {
     "Three": "Ẹta",
     "Four": "Ẹlẹ",
     "Five": "Ẹlu"
-}
-
+},
+"igbo": {
+    "hello": "Ndewo",
+    "Good morning": "Ụtụtụ ọma",
+    "Thank you": "Daalụ",
+    "Please": "Biko",
+    "Water": "Mmiri",
+    "Food": "Nri",
+    "House": "Ụlọ",
+    "School": "Ụlọ akwụkwọ",
+    "Book": "Akwụkwọ",
+    "Friend": "Enyi",
+    "Love": "Ịhụnanya",
+    "Mother": "Nne",
+    "Father": "Nna",
+    "Child": "Nwa",
+    "Sun": "Anyanwụ",
+    "Moon": "Ọnwa",
+    "Fire": "Ọkụ",
+    "Tree": "Osisi",
+    "Come": "Bịa",
+    "Go": "Gaa"
+},
 window.mainloop()
