@@ -109,16 +109,30 @@ Dictionary = {
     "Tree": "Osisi",
     "Come": "Bịa",
     "Go": "Gaa"
- }
-
-
-
-
-
-
- 
+ },
+"yoruba": {
+        "hello": "Bawo",
+        "good morning": "E kaaro",
+        "thank you": "E se",
+        "please": "Jowo",
+        "water": "Omi",
+        "food": "Ounje",
+        "house": "Ile",
+        "school": "Ile-iwe",
+        "book": "Iwe",
+        "friend": "Ore",
+        "love": "Ife",
+        "mother": "Iya",
+        "father": "Baba",
+        "child": "Omo",
+        "sun": "Oorun",
+        "moon": "Osupa",
+        "fire": "Ina",
+        "tree": "Igi",
+        "come": "Wa",
+        "go": "Lo"
+    } 
 }
-
 
 def search_word(word):
     matches = []
