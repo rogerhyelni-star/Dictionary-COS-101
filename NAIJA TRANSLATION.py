@@ -66,4 +66,34 @@ Dictionary = {
     "house": "Usha",
     "king": "Tor"
 },
-window.mainloop()
+
+igala_dictionary = {
+    "Good morning": "Olo-du-du",
+    "Good afternoon": "Ọlọ'rọka",
+    "Good evening": "Ọla'nẹ",
+    "Good night": "Ch'odudu du",
+    "Goodbye": "Ch'ẹgbatugba",
+    "Welcome": "Ọlalẹ",
+    "How are you?": "Awẹle",
+    "Thank you": "Nago",
+    "Friend": "Onuku",
+    "Father": "Atah",
+    "Mother": "Iye",
+    "Child": "Ọma",
+    "Brother/Sister": "Ọmaye",
+    "Husband": "Ọkọ",
+    "Wife": "Ọya",
+    "Rice": "Ochikapa",
+    "Yam": "Uchu",
+    "Beans": "Ẹgwa",
+    "Cassava": "Abacha",
+    "Maize": "Akpa",
+    "Orange": "Alemu",
+    "Banana": "Ọgede",
+    "One": "Ookaa",
+    "Two": "Eji",
+    "Three": "Ẹta",
+    "Four": "Ẹlẹ",
+    "Five": "Ẹlu"
+}
+
