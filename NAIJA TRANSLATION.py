@@ -44,5 +44,26 @@ Dictionary = {
         "king": "Kuhyi"
     },
 
-
+"tiv": {
+    "God": "Aôndo",
+    "water": "Mngu",
+    "heart": "Ishima",
+    "land": "Tar",
+    "food": "Utyo",
+    "friend": "Or",
+    "child": "Wan",
+    "father": "Ter",
+    "mother": "Mama",
+    "woman": "Kwase",
+    "man": "Ortar",
+    "seed": "Ikyav",
+    "strength": "Ikyume",
+    "people": "Mhemba",
+    "person": "Ior",
+    "sky": "Aondo",
+    "sun": "Iyuhe",
+    "moon": "Ikyondo",
+    "house": "Usha",
+    "king": "Tor"
+},
 window.mainloop()
